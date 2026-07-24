@@ -1,6 +1,6 @@
 # Edison Zhu
 
-Founding Engineer @ WithAI (YC S26) — building the AI-native workspace for hedge fund analysts: autonomous agent infrastructure, LLM pipelines, and the CI/CD that ships it all.
+Founding Engineer @ [WithAI](https://withai.co) (YC S26) — building the AI-native workspace for hedge fund analysts: autonomous agent infrastructure, LLM pipelines, and the CI/CD that ships it all.
 
 BSE in Operations Research & Financial Engineering @ Princeton '28, pursuing minors in Computer Science and Robotics. Research assistant at Princeton Robotic Intelligence and Systems — fine-tuning generative world models and building retrieval-augmented memory for robots.
 
